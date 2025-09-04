@@ -10,6 +10,7 @@ angular-dotnet-app/
 ├── server/          # .NET Web API
 ├── .github/
 │   └── workflows/   # GitHub Actions CI/CD
+├── .gitignore
 └── README.md
 ```
 
