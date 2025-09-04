@@ -1,0 +1,47 @@
+# .NET
+server/bin/
+server/obj/
+server/*.user
+server/*.suo
+server/*.userosscache
+server/*.sln.docstates
+server/[Dd]ebug/
+server/[Dd]ebugPublic/
+server/[Rr]elease/
+server/[Rr]eleases/
+server/x64/
+server/x86/
+server/[Ww][Ii][Nn]32/
+server/[Aa][Rr][Mm]/
+server/[Aa][Rr][Mm]64/
+server/bld/
+server/[Bb]in/
+server/[Oo]bj/
+server/[Ll]og/
+server/[Ll]ogs/
+
+# Angular
+client/node_modules/
+client/dist/
+client/.angular/
+client/e2e/
+client/coverage/
+client/*.log
+client/.DS_Store
+client/Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
